@@ -1,0 +1,19 @@
+[
+    {
+        "type": "normal",
+        "fileName": "profile-custom.svg",
+        "backgroundColor": "#030407",
+        "foregroundColor": "#c9d1d9",
+        "strongColor": "#00d4ff",
+        "weakColor": "#30363d",
+        "radarColor": "#a855f7",
+        "growingAnimation": true,
+        "contribColors": [
+            "#10151f",
+            "#0e4a6b",
+            "#0891b2",
+            "#00d4ff",
+            "#a5f3fc"
+        ]
+    }
+]
