@@ -75,7 +75,7 @@ I build immersive 3D experiences and interactive applications. Passionate about 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mohak-mittal/mohak-mittal/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/mohak-mittal-2/mohak-mittal-2/output/github-contribution-grid-snake.svg" alt="snake animation" width="100%"/>
 
 <br/><br/>
 
