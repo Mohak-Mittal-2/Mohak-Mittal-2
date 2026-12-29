@@ -46,7 +46,7 @@ jobs:
 
       - name: Generate language visualizer
         env:
-          GITHUB_USERNAME: Mohak-Mittal
+          GITHUB_USERNAME: Mohak-Mittal-2
           LANGUAGE_SCAN_TOKEN: ${{ secrets.LANGUAGE_SCAN_TOKEN }}
         run: |
           python scripts/generate_all_languages.py
