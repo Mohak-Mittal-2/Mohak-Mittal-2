@@ -80,7 +80,7 @@
           <circle r="30" fill="url(#chipPad)" filter="url(#glow3)"/>
           <text y="7" font-size="22">📁</text>
         </g>
-        <circle cx="-8" cy="48" r="4" fill="#8fe3ff"/><text x="7" y="52" font-size="14" font-weight="bold" text-anchor="start" filter="url(#glow3)">1 Repos</text>
+        <circle cx="-8" cy="48" r="4" fill="#8fe3ff"/><text x="7" y="52" font-size="14" font-weight="bold" text-anchor="start" filter="url(#glow3)">13 Repos</text>
       </g>
 
       <g transform="translate(360,290)">
